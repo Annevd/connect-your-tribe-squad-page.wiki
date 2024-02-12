@@ -14,7 +14,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 - [x] Eerste versie visitekaartje klaar
 
 ### Week 2:
-- [ ] Werkende squadpage klaar
+- [ ] Eerste versie werkende squadpage klaar
 
 ### Week 3:
 - [ ] Alles af en presenteren
