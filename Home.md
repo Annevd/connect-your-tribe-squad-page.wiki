@@ -3,7 +3,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 ## DLC
 
 - [Analyseren](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/1.-Analyseren)
-- [Ontwerpen]()
+- [Ontwerpen](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/2.-Ontwerpen)
 - [Bouwen]()
 - [Integreren]()
 - [Testen]()
