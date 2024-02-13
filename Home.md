@@ -4,7 +4,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 
 - [Analyseren](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/1.-Analyseren)
 - [Ontwerpen](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/2.-Ontwerpen)
-- [Bouwen]()
+- [Bouwen](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/3.-Bouwen)
 - [Integreren]()
 - [Testen]()
 
