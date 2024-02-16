@@ -17,7 +17,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 - [x] Eerste versie werkende squadpage klaar
 
 ### Week 3:
-- [ ] Filter/sorteer functie
+- [ ] Filter/sorteer interactie
 - [ ] Alles af en presenteren
 
 
