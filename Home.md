@@ -8,6 +8,10 @@ Welcome to the connect-your-tribe-squad-page wiki!
 - [Integreren](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/4.-Integreren)
 - [Testen](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/5.-Testen)
 
+### Overig
+
+-[Kampvuursessie](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/Kampvuursessie)
+
 ## Sprint planning
 
 ### Week 1:
