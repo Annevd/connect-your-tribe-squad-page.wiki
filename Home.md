@@ -30,3 +30,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 - [x] Je hebt comments in je Node-code waarmee de code is uitgelegd
 - [x] Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 - [x] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+## Reflectie Roadmap
+
+![IMG_9341](https://github.com/Annevd/connect-your-tribe-squad-page/assets/144004647/44858a4a-0278-4564-90ef-2760d6adaf99)
