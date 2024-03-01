@@ -29,7 +29,7 @@ We hebben elkaar vervolgens allemaal individueel feedback gegeven.
 ### Daan 
 
 **Tips:**
-- Meer aandacht besteden aan meerdere ideeën schetsen
+- Meer aandacht besteden aan ideegeneratie
 
 **Tops:**
 - Coole game
