@@ -10,7 +10,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 
 ### Overig
 
--[Kampvuursessie](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/Kampvuursessie)
+- [Kampvuursessie](https://github.com/Annevd/connect-your-tribe-squad-page/wiki/Kampvuursessie)
 
 ## Sprint planning
 
